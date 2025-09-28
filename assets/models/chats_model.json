@@ -1,0 +1,22 @@
+{
+    "connections": [
+        "pabloboiii09@gmail.com",
+        "raihanrehan12120@gmail.com"
+    ],
+    "chat": [
+        {
+            "pengirim": "pabloboiii09@gmail.com",
+            "penerima": "raihanrehan12120@gmail.com",
+            "pesan": "yang bener aja",
+            "time": "2024-08-25T13:28:59.748721",
+            "isRead":true
+        },
+        {
+            "pengirim": "raihanrehan12120@gmail.com",
+            "penerima": "pabloboiii09@gmail.com",
+            "pesan": "ruggiiii dong",
+            "time": "2024-08-25T13:29:02.748721",
+            "isRead":false
+        }
+    ]
+}
